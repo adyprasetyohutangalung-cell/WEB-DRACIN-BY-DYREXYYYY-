@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web dracin by dyrexyyyy</title>
+    <style>
+        /* Reset dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body hitam dengan teks putih */
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        /* Header hitam dengan aksen merah */
+        header {
+            background-color: #0a0a0a;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 3px solid #ff0000;
+            box-shadow: 0 2px 10px rgba(255, 0, 0, 0.3);
+        }
+
+        /* Logo huruf "D" */
+        .logo {
+            width: 50px;
+            height: 50px;
+            background-color: #ff0000;
+            color: #000;
+            font-size: 2.5rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;  /* bentuk persegi dengan sudut tumpul */
+            margin-right: 15px;
+            text-shadow: 1px 1px 0 #fff;
+            box-shadow: 0 0 15px #ff0000;
+        }
+
+        /* Judul web */
+        .judul {
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 300;
+            color: #fff;
+        }
+
+        /* Kata "dracin" diberi warna merah */
+        .judul span {
+            color: #ff0000;
+            font-weight: bold;
+        }
+
+        /* Container iframe dengan garis merah */
+        .iframe-container {
+            flex: 1;
+            width: 100%;
+            background-color: #111;
+            border-top: 2px solid #ff0000;
+            border-bottom: 2px solid #ff0000;
+        }
+
+        /* Iframe penuh */
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: #fff; /* latar saat kosong */
+        }
+
+        /* Footer hitam dengan aksen merah */
+        footer {
+            background-color: #0a0a0a;
+            padding: 8px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #aaa;
+            border-top: 2px solid #ff0000;
+        }
+
+        footer span {
+            color: #ff0000;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Logo huruf D -->
+        <div class="logo">D</div>
+        <!-- Judul dengan aksen merah -->
+        <div class="judul">web <span>dracin</span> by dyrexyyyy</div>
+    </header>
+
+    <!-- Container untuk iframe -->
+    <div class="iframe-container">
+        <iframe src="https://m.mydramawave.com/" title="Dracin Player" allowfullscreen></iframe>
+    </div>
+
+    <footer>
+        <span>© 2026</span> web dracin by dyrexyyyy
+    </footer>
+</body>
+</html>
